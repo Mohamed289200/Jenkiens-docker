@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+
+  petclinic:
+
+    image: jenkins-pet:latest
+
+    container_name: petclinic-app
+
+    ports:
+
+      - "99:80"
+
+    restart: unless-stopped
